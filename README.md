@@ -5,7 +5,7 @@ Er besteht aus einer einzelnen HTML-Datei und läuft komplett offline im Browser
 Gedacht ist er für den Grobzuschnitt an der Plattensäge: übersichtliche Pläne, gleiche Teile gebündelt, 
 saubere Materialliste zum Ausdrucken.
 
-**https://fraselbasel.github.io/Zuschnitt-Optimierer/
+**Live ansehen:** https://fraselbasel.github.io/Zuschnitt-Optimierer/
 
 ## Features
 
