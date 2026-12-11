@@ -48,7 +48,7 @@ saubere Materialliste zum Ausdrucken.
 3. Logik und Rechentiefe wählen und berechnen lassen.
 4. Ergebnis prüfen und als PDF ausgeben.
 
-Es werden keine Daten an einen Server geschickt, alles läuft lokal im Browser.
+Es werden keine Daten an einen Server geschickt, alles läuft lokal im Browser. (wenn dee Code lokal im eigenen Browser ausgeführt wird! Der oben aufgeführte Link sendet natürlich Daten!)
 
 ## Hinweis
 
